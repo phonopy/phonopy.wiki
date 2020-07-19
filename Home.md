@@ -1,1 +1,1 @@
-Welcome to the phonopy wiki!
+* [List of questions](https://github.com/phonopy/phonopy/wiki/List-of-questions)
