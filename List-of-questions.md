@@ -9,3 +9,9 @@ Please provide these information before submitting your question to phonopy mail
 ## Sum of values in `total_dos.dat` or `projected_dos.dat` doesn't agree with number of phonon modes.
 Unit of DOS is [states/frequency]. Integration over frequency gives the number of phonon modes.
 
+## I want to do bra-bra-bra. Tell me how to do it.
+Before asking, please read through the documentation and run examples. Then you may ask the question like
+
+- I ran this example, but I can't understand this line. How should I specify the settings in my case? My system is ...
+- I read the documentation and I think this tag is related. But the definition is unclear for me. What I want to know is ....
+- Like this example, I ran my calculation, but I could not get the result I expect. What I expect is the value around ...
