@@ -10,7 +10,7 @@ Please provide these information before submitting your question to phonopy mail
 Unit of DOS is [states/frequency]. Integration over frequency gives the number of phonon modes.
 
 ## I want to do bra-bra-bra. Tell me how to do it.
-Before asking, please read through the documentation and run examples. Then you may ask the question like
+Before asking, please read through the documentation and run examples. Then you may ask the questions in ways like below:
 
 - I ran this example, but I can't understand this line. How should I specify the settings in my case? My system is ...
 - I read the documentation and I think this tag is related. But the definition is unclear for me. What I want to know is ....
