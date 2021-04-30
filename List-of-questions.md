@@ -1,3 +1,5 @@
+Asking questions is difficult. Answering questions is even more difficult. Your question may not be well understood and may not be answered if the question is not clear. So, before asking questions, please discuss with your supervisors and colleagues. Even if people around you are not familiar with phonopy, they may give you advice how your question will be understood well to be answered better.
+
 ## My phonopy crashed. Why?
 To understand your issue, we need to know:
 
@@ -15,3 +17,7 @@ Before asking, please read through the documentation and run examples. Then you 
 - I ran this example, but I can't understand this line. How should I specify the settings in my case? My system is ...
 - I read the documentation and I think this tag seems something related to what I want to do. But the definition is unclear for me. What I want to know is ....
 - Like this example, I ran my calculation, but I could not get the result as I expected. What I expect is the value around ...
+
+## My calculation is secret, so I can't send my results for reproduction of the errors.
+
+Please prepare another calculation that is not secret to reproduce your issue.
