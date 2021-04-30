@@ -20,4 +20,4 @@ Before asking, please read through the documentation and run examples. Then you 
 
 ## My calculation is secret, so I can't send my results to reproduce my problem.
 
-Please prepare another calculation that is not secret to reproduce your issue.
+Please prepare another calculation that is not secret and that reproduces your problem.
