@@ -18,6 +18,6 @@ Before asking, please read through the documentation and run examples. Then you 
 - I read the documentation and I think this tag seems something related to what I want to do. But the definition is unclear for me. What I want to know is ....
 - Like this example, I ran my calculation, but I could not get the result as I expected. What I expect is the value around ...
 
-## My calculation is secret, so I can't send my results for reproduction of the errors.
+## My calculation is secret, so I can't send my results to reproduce my problem.
 
 Please prepare another calculation that is not secret to reproduce your issue.
