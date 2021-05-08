@@ -15,7 +15,7 @@ type1cm
 cm-super
 zhmetrics
 ```
-These are installed using miktex-console
+These are installed using miktex-console that can be invoked by
 ```
 > miktex-console
 ```
