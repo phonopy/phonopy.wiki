@@ -20,4 +20,5 @@ Click "Package", search the following font names, and install them.
 ```
 type1cm
 cm-super
+zhmetrics
 ```
