@@ -5,3 +5,9 @@ After installing miniconda, open Anaconda Powershell Prompt. If you are familiar
 ```
 > conda install -c conda-forge phonopy seekpath
 ```
+Now it is ready to use phonopy. Thermal properties such as heat capacity can be calculated at this step.
+
+To draw phonon band structure with matplotlib properly, latex environment is necessary. For this purpose, MiKTeX may be installed by
+```
+> conda install -c conda-forge miktex
+```
