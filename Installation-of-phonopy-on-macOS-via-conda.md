@@ -5,4 +5,7 @@ After installing miniconda, open terminal. If you are familiar with conda, it is
 ```
 % conda install -c conda-forge phonopy seekpath
 ```
-To draw phonon band structure, latex environment is necessary. For this, installation of MacTeX is recommended. The detail is found at http://www.tug.org/mactex/.
+Thermal properties such as heat capacity can be calculated at this step.
+
+To draw phonon band structure with matplotlib properly, latex environment is necessary. 
+For this, installation of MacTeX is recommended. The detail is found at http://www.tug.org/mactex/.
