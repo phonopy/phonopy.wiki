@@ -15,7 +15,7 @@ Three additional fonts are necessary. These are installed as follows.
 ```
 > miktex-console
 ```
-Click "Package" and search the following font names and install them.
+Click "Package", search the following font names, and install them.
 
 ```
 type1cm
