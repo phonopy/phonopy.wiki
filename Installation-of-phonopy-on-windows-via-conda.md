@@ -11,7 +11,7 @@ To draw phonon band structure with matplotlib properly, latex environment is nec
 ```
 > conda install -c conda-forge miktex
 ```
-
+Three additional fonts are necessary. These are installed as follows.
 ```
 > miktex-console
 ```
